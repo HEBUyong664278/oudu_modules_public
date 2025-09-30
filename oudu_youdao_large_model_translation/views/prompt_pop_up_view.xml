@@ -1,0 +1,26 @@
+<odoo>
+    <data>
+        <!-- explicit form view definition -->
+        <record model="ir.ui.view" id="oudu_prompt_pop_up_form">
+            <field name="name">prompt pop-up</field>
+            <field name="model">prompt.pop.up</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <field name="name" invisible="1"/>
+                        <group>
+                            <label for="time_s" string="spend time"/>
+                            <div>
+                                <field name="time_s" readonly="1" class="oe_inline" style="text-align: center;"/>
+                                second
+                            </div>
+                        </group>
+                    </sheet>
+                    <footer>
+                        <button string="OK" class="btn-primary" special="cancel" data-hotkey="x"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>

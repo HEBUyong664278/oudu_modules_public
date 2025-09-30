@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_youdao_translation_api,youdao_translation_api,model_youdao_translation_api,base.group_user,1,1,1,1
+access_youdao_language_group,youdao_language_group,model_youdao_language_group,base.group_user,1,1,1,1
+access_youdao_large_model_translation,youdao_large_model_translation,model_youdao_large_model_translation,base.group_user,1,1,1,1
+access_prompt_pop_up,prompt_pop_up,model_prompt_pop_up,base.group_user,1,1,1,1

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <data>
+        <!-- Top menu item -->
+        <menuitem name="Youdao Cloud Large Model Translation" id="oudu_youdao_translation" web_icon="oudu_youdao_large_model_translation,static/description/icon.png">
+            <menuitem name="Large model translation" id="oudu_youdao_large_model_translation_men" action="oudu_youdao_large_model_translation_act"/>
+            <menuitem name="Language control group" id="oudu_youdao_language_group_men" action="oudu_youdao_language_group_act"/>
+            <menuitem name="Youdao Cloud Translation API" id="oudu_youdao_translation_api_men" action="oudu_youdao_translation_api_act"/>
+        </menuitem>
+    </data>
+</odoo>

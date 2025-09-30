@@ -1,0 +1,41 @@
+<odoo>
+    <data>
+        <!-- explicit form view definition -->
+        <record model="ir.ui.view" id="oudu_youdao_translation_api_form">
+            <field name="name">Online Model Translation API</field>
+            <field name="model">youdao.translation.api</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="api_key" password="1" required="1"/>
+                            <field name="app_secret" password="1" required="1"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="oudu_youdao_translation_api_list">
+            <field name="name">Online Model Translation API</field>
+            <field name="model">youdao.translation.api</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="name"/>
+                    <field name="api_key" password="1"/>
+                    <field name="app_secret" password="1"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="oudu_youdao_translation_api_act">
+            <field name="name">Online Model Translation API</field>
+            <field name="res_model">youdao.translation.api</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+    </data>
+</odoo>

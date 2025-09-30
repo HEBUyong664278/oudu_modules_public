@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!--FINAL INDEX UPDATED-->
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+          integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <style>
+        .nav-tabs li .active {
+            background-color: #bb89aa;
+            color: #fff !important;
+        }
+
+        .accordion .card-body {
+            background-color: #f0f4f7;
+        }
+
+        .accordion .fa {
+            margin-right: 0.5rem;
+        }
+
+        .accordion button,
+        .accordion button:hover,
+        .accordion button:focus {
+            text-decoration: none;
+        }
+
+        .card-header:after {
+            content: "\2212";
+            color: #000;
+            font-weight: bold;
+            float: left;
+            margin-right: 13px;
+            margin-left: 0px;
+            font-size: 18px;
+        }
+
+        .collapsed:after {
+            content: '\002B';
+        }
+
+
+
+
+
+    </style>
+    <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.maxHeight) {
+                    panel.style.maxHeight = null;
+                } else {
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                }
+            });
+        }
+
+
+
+
+
+    </script>
+</head>
+<body>
+<!-- HERO -->
+<div class="container" style="width:84vw">
+    <!--Slide-->
+    <div class="row" style="padding: 4rem 2.5rem 0 !important; background-color: #fff !important;">
+        <div class="col-lg-12 d-flex flex-column align-items-center">
+            <h1 class="text-center text-uppercase"
+                style="font-family: Montserrat, 'sans-serif' !important; font-size: 67px !important; color: #5154a5; font-weight: 900 !important;">
+                <span style="color:#5154a5;">有道云大模型翻译</span>
+            </h1>
+            <p class="my-1 text-center text-uppercase"
+               style="letter-spacing: 4px !important; color: #74788D !important;font-size: 21px;font-weight: bold;">
+                大型模型翻译：翻译的好助手，使用此服务可以完成翻译、润色、扩写等功能。API可以处理各种复杂的语言结构、词汇和语境，提供高质量的翻译结果
+有道云大模型翻译访问频率受限,翻译过程容易出现411提示，所以减缓了翻译速度。</p>
+            <p class="my-1 text-center text-uppercase"
+               style="letter-spacing: 4px !important; color: #74788D !important;font-size: 21px;font-weight: bold;">
+                有道云大模型翻译容易出现访问频率受限，出现411提示，所以减缓了翻译速度。适用于研究。
+                </p>
+        </div>
+        <div class="mt-5 col-lg-12 d-flex flex-column align-items-center">
+
+            <div style="margin:2rem">
+                <img src="./icon.png"
+                     class="col-lg-12 d-flex flex-column align-items-center">
+            </div>
+        </div>
+        <div class="row my-5">
+            <div class="col-sm-12 col-md-12-col-lg-2">
+                <h2 style="font-weight: bold; color: #3D3D4E;">
+                    点击新建添加API接口，输入在有道云提供的 API Key、App Secret，点击保存完成API的添加
+                </h2>
+                <hr/>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-6">
+                <div style="box-shadow: 0px 2px 3px 0px rgba(0,0,0,0.1); background-color: white; padding: 0px; margin-top: 15px; margin-bottom: 15px; ">
+                    <img src="images/youdao_api.png"/>
+                </div>
+            </div>
+        </div>
+        <div class="row my-5">
+            <div class="col-sm-12 col-md-12-col-lg-2">
+                <h2 style="font-weight: bold; color: #3D3D4E;">
+                    语言对照组
+                </h2>
+                <p style="font-weight: bold; color: #777783; font-size: 24px;">
+                    创建语种语言对照表，设置语种代码。用于选择翻译接口时，获取对应的语种，进行翻译数据
+                </p>
+                <p style="font-weight: bold; color: #777783; font-size: 24px;">
+                </p>
+                <hr/>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6">
+                <div style="box-shadow: 0px 2px 3px 0px rgba(0,0,0,0.1); background-color: white; padding: 0px; margin-top: 15px; margin-bottom: 15px; ">
+                    <img src="images/youdao_languae.png"/>
+                </div>
+            </div>
+        </div>
+        <div class="row my-5">
+            <div class="col-sm-12 col-md-12-col-lg-2">
+                <h2 style="font-weight: bold; color: #3D3D4E;">
+                    字段内容翻译
+                </h2>
+                <p style="font-weight: bold; color: #777783; font-size: 24px;">
+                    选择模型、选择翻译的字段、api接口，选择翻译的语言，之后点击 翻译
+                </p>
+                <hr/>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-6">
+                <div style="box-shadow: 0px 2px 3px 0px rgba(0,0,0,0.1); background-color: white; padding: 0px; margin-top: 15px; margin-bottom: 15px; ">
+                    <img src="images/youdao_translation.png"/>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
